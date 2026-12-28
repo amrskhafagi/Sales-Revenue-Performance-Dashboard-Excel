@@ -20,6 +20,11 @@ Excel only. The order table is the single source; pivot tables produce every cut
 
 Four years of US retail order data, 2014 to 2017 on the workbook's Year axis: order date, customer, city, state, region, sales rep, category, sub-category, sales, quantity, discount and whether the order was returned.
 
+## Open it
+
+Open Sales_and_Revenue_Dashboard.xlsx in Excel to see the dashboard page with the pivot tables and charts behind it.
+
 ## Files
 
-- sales-dashboard.jpg, the dashboard page.
+- Sales_and_Revenue_Dashboard.xlsx, the workbook behind the dashboard: the order table, the pivot tables and the charts on the page.
+- sales-dashboard.jpg, the dashboard page as an image.
